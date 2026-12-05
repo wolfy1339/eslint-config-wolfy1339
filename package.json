@@ -1,6 +1,6 @@
 {
   "name": "@hellomouse/eslint-config-wolfy1339",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "My base eslint config shared troughout my projects",
   "main": "index.cjs",
   "module": "index.mjs",
@@ -28,14 +28,12 @@
     "README.md"
   ],
   "peerDependencies": {
-    "eslint": ">=9.0.0"
-  },
-  "devDependencies": {
-    "@types/eslint": "^9.6.1"
+    "eslint": ">=10.0.0"
   },
   "dependencies": {
-    "@eslint/js": "^9.22.0",
-    "@hellomouse/eslint-config-google": "^0.15.0-flat.3"
+    "@eslint/js": "^10.0.1",
+    "@hellomouse/eslint-config-google": "^0.15.0-flat.4",
+    "globals": "^17.0.0"
   },
   "publishConfig": {
     "access": "public"
